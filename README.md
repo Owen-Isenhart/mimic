@@ -1,0 +1,2 @@
+# mimic
+copycat chess engine
